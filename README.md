@@ -1,4 +1,5 @@
-# On-Chip Communication: Lab 1 — Handshaking Protocol
+# On-Chip Communication: 
+Handshaking Protocol
 
 ## 📌 Overview
 
